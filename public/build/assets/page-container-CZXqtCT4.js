@@ -1,0 +1,1 @@
+import{j as o}from"./app-CmiVLjco.js";import{c as a}from"./button-CgchZNJR.js";function t({children:r,className:e}){return o.jsx("div",{className:a("glass-card bubble-shadow space-y-6 rounded-3xl border border-white/30 p-4 backdrop-blur-xl md:p-6 dark:border-white/10",e),children:r})}export{t as P};
